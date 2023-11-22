@@ -7,4 +7,6 @@ This is an outline of how the flujo de trabajo go
 
 Based on the requested info, spatial data is created and exported to a project specific filegeodatabase.  
 
+# What are the expected outputs?
+
 ### Creates a Directory, a Filegeodatabase, metadata.txt file
