@@ -6,4 +6,6 @@ Here we will learn about Github Wikis and discuss the project.
 tkinter  
 arcpy  
 PIL  
+shutil  
+time  
 
